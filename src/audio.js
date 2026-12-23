@@ -3,7 +3,7 @@ import {Matrix4, Vector3} from 'three'
 // `flies` are the ones that may be heard, `ear` is where the listener is and which way is right.
 export const heard = {flies: [], ear: new Matrix4()}
 export function createAudio() {
-  let ctx, master, music, noise, voices = [], fade, on = false, beat = 0, timer
+  let ctx, master, music, noise, voices = [], fade, on = true, beat = 0, timer
   const now = () => ctx.currentTime
   function boot() {
     ctx = new (window.AudioContext || window.webkitAudioContext)(); master = ctx.createGain(); master.gain.value = 0
@@ -62,6 +62,7 @@ export function createAudio() {
   }
   return {
     get on() { return on },
+    start() { if (!on) return; if (!ctx) boot(); ctx.resume(); master.gain.setTargetAtTime(.85, now(), .06) },
     toggle() { on = !on; if (on && !ctx) boot(); if (on) ctx.resume(); if (ctx) master.gain.setTargetAtTime(on ? .85 : 0, now(), .06); clearTimeout(fade); if (!on) fade = setTimeout(rest, 500); return on },
     play(name, ...a) { if (on && ctx.state === 'running') sounds[name](...a) },
 // `fly` is how far the nearest one is. In the menu there is none, and when the game is paused all is quiet.

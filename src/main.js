@@ -161,7 +161,7 @@ const hands = createInput({screen: () => game.screen, orbit, coarse, free: TEST,
   begin, restart, pause, sound, leap, look: cam.turn, close: closeNotes, leaf: by => page(game.note + by), eyes: v => { game.look = v },
   point(x, y) { watchTo.set(x, y); game.watched = clock }
 }})
-$('#sound').onclick = sound; $('#pause').onclick = pause; $('#play').onclick = begin
+$('#sound').onclick = sound; addEventListener('pointerdown', () => audio.start(), {once: true}); addEventListener('keydown', () => audio.start(), {once: true}); $('#pause').onclick = pause; $('#play').onclick = begin
 
 // ---------------------------------------------------------------- loop
 // After the landing the thread goes slack. It hangs a little where there is room under it, and never through a table.
