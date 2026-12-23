@@ -1,0 +1,53 @@
+{
+  "asset": "wood_table_worn",
+  "name": "Wood Table Worn",
+  "source": "https://polyhaven.com/a/wood_table_worn",
+  "provider": "Poly Haven",
+  "authors": {
+    "Dimitrios Savva": "Photography",
+    "Rico Cilliers": "Processing"
+  },
+  "license": "CC0",
+  "kind": "surface",
+  "variant": "4k",
+  "provider_dimensions": [
+    549.9999523162842,
+    550.0000715255737
+  ],
+  "files": [
+    {
+      "role": "Diffuse",
+      "path": "Diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_diff_4k.jpg",
+      "bytes": 12097188,
+      "sha256": "1261fb3ab3fad39259528ea3db8b401fbfa2e09fc833e0913ca489938985cb9d",
+      "pixels": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "role": "nor_gl",
+      "path": "nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_nor_gl_4k.jpg",
+      "bytes": 11350528,
+      "sha256": "8cec3d34bbea6de2699796826b6632a6962e24f17a6456734d570e0e51325ba9",
+      "pixels": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "role": "arm",
+      "path": "arm.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_arm_4k.jpg",
+      "bytes": 13899426,
+      "sha256": "3ebe65b81b1e9c9459f86d10f6c620a7437cbe960af733406abd023dedb10654",
+      "pixels": [
+        4096,
+        4096
+      ]
+    }
+  ],
+  "download_bytes": 37347142
+}

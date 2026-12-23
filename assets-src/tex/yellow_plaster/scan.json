@@ -1,0 +1,52 @@
+{
+  "asset": "yellow_plaster",
+  "name": "Yellow Plaster",
+  "source": "https://polyhaven.com/a/yellow_plaster",
+  "provider": "Poly Haven",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "license": "CC0",
+  "kind": "surface",
+  "variant": "2k",
+  "provider_dimensions": [
+    2000,
+    2000
+  ],
+  "files": [
+    {
+      "role": "Diffuse",
+      "path": "Diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_diff_2k.jpg",
+      "bytes": 1431013,
+      "sha256": "17bfd8be29801531ea5477bfa6c4545ea68adcad3f589093193b643617ae34ee",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "nor_gl",
+      "path": "nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_nor_gl_2k.jpg",
+      "bytes": 1841039,
+      "sha256": "9c6cd2ab745790ffb153f8c6e2ce35941f460fef1b7bb093f4f43750356a1465",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "arm",
+      "path": "arm.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_arm_2k.jpg",
+      "bytes": 483119,
+      "sha256": "61e5e3f07c9ba08ca0b67a2d9e2663a5f756dbd8966be67d9b839eca9cc06d51",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 3755171
+}

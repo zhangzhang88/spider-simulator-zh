@@ -1,0 +1,14 @@
+{
+ "title": "Spider Simulator",
+ "summary": "Be a real jumping spider on a giant breakfast table. Stalk flies, pounce with true-to-life physics, and collect 24 facts about how spiders work.",
+ "description": "You are a jumping spider about two centimetres long, and breakfast is the size of a city. Crawl over apples, teacups and books, creep up on a fly, crouch and pounce. Every leap is worked out with real gravity and checked against measurements of real jumping spiders, then shown 5 times slower with the numbers on screen. See through its eight eyes, hang upside down, climb back up a safety thread, and collect 24 short field notes from published research. Stay in one place too long and a red outline appears: be somewhere else when the flyswatter lands.",
+ "developer": "Margin Systems",
+ "developer_url": "https://github.com/marginsystems",
+ "engine": "three-js",
+ "genre": "arcade",
+ "license": "mit",
+ "source_url": "https://github.com/marginsystems/spider-simulator",
+ "license_url": "https://github.com/marginsystems/spider-simulator/blob/main/LICENSE",
+ "controls": "WASD or arrows to crawl, Shift to stalk, mouse to look, hold Space to crouch and let go to pounce, hold E to see through its eyes, Escape to pause, Enter to start, R to start over, M for sound. On touchscreens use the stick, drag to look, and hold Pounce or Eyes.",
+ "cover": "cover.jpg"
+}

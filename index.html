@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1a0f08">
+<meta name="description" content="你是一只真正的跳蛛，站在一张巨大的早餐桌上。跳跃动作按已发表的实测数据校验。">
+<link rel="preload" href="%BASE_URL%data/level.json" as="fetch" crossorigin>
+<link rel="preload" href="%BASE_URL%data/kitchen.0.glb" as="fetch" crossorigin fetchpriority="high">
+<link rel="preload" href="%BASE_URL%data/kitchen.1.glb" as="fetch" crossorigin fetchpriority="high">
+<link rel="icon" href="data:,"><title>跳蛛模拟器</title>
+</head>
+<body data-screen="loading">
+<canvas id="world" aria-label="跳蛛模拟器游戏画面"></canvas>
+<div id="shade"></div>
+<div id="corner"><button id="sound" aria-label="打开声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4Z" fill="currentColor"/><path class="wave" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.5 7.5 0 0 1 0 10.4"/><path class="cross" d="m16 9.5 5 5m0-5-5 5"/></svg></button><button id="pause" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke-width="3"/></svg></button></div>
+<main id="menu">
+  <h1><span id="titleA">跳蛛</span><em id="titleB">模拟器</em></h1>
+  <p id="story">八条腿，一顿早餐。
+赶在闹钟响之前抓苍蝇。</p>
+  <dl id="results"></dl>
+  <div id="go"><div id="wait" role="progressbar" aria-label="加载中" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><p><span id="stage">正在唤醒跳蛛</span><b id="percent">0%</b></p><div id="line"><i id="thread"></i><i id="bead"></i></div></div><button id="play" disabled><span id="label">开始捕猎</span></button><button id="again" hidden><span>重新开始</span></button><button id="open" disabled><span>观察笔记</span><b id="have">0/24</b></button></div>
+  <div id="keys"><p class="desk"><span><kbd>WASD</kbd> 移动</span><span><kbd>鼠标</kbd> 看向四周</span><span><kbd>Shift</kbd> 潜行</span></p><p class="desk"><span><kbd>空格</kbd> 按住蓄力，松开扑出</span><span><kbd>E</kbd> 蜘蛛视角</span></p><p class="desk"><span><kbd>拖动</kbd> 让跳蛛转个身</span></p><p class="touch">拖动可以让跳蛛转个身。游戏中左手拇指负责爬行，右手拇指负责看向四周。按住「扑」蹲下蓄力，松开就跳出去。</p></div>
+</main>
+<a id="maker" href="https://mergestorm.ai/?utm_source=spider-simulator&amp;utm_medium=game&amp;utm_campaign=built-by" target="_blank" rel="noopener"><svg viewBox="64 64 384 384" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="103.685" y="79.639" width="336.635" height="32.005"/><rect x="71.68" y="143.816" width="288.545" height="32.005"/><rect x="103.685" y="207.993" width="192.363" height="32.005"/><rect x="151.775" y="272.002" width="176.277" height="32.005"/><rect x="215.952" y="336.179" width="96.182" height="32.005"/><rect x="264.043" y="400.356" width="32.005" height="32.005"/></svg><span>由 <b>Mergestorm</b> 制作</span></a>
+<section id="notes" inert>
+  <p id="page"></p>
+  <h2 id="figure"></h2>
+  <h3 id="fact"></h3>
+  <p id="words"></p>
+  <p id="source"></p>
+  <div id="turn"><button id="prev" aria-label="上一条笔记"><svg viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></svg></button><div id="marks" role="tablist" aria-label="观察笔记"></div><button id="next" aria-label="下一条笔记"><svg viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg></button><button id="back"><span>返回</span></button></div>
+</section>
+<section id="hud" inert>
+  <div id="score"><b id="points">0</b><span id="combo"></span></div>
+  <div id="clock"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle id="ring" cx="18" cy="18" r="15" pathLength="1"/></svg><b id="time">75</b></div>
+  <div id="toast" role="status"></div><div id="hint"></div>
+  <div id="reticle"></div><div id="prey"><i></i></div>
+  <div id="lab" aria-hidden="true"><p id="labTitle">瞄准中</p><dl><div><dt>距离</dt><dd id="gap"></dd></div><div><dt>起跳速度</dt><dd id="speed"></dd></div><div><dt>角度</dt><dd id="angle"></dd></div><div><dt>滞空时间</dt><dd id="air"></dd></div></dl><p id="path"></p><p id="why"></p></div>
+  <aside id="card" role="status"><b id="cardFigure"></b><div><strong id="cardTitle"></strong><p id="cardText"></p></div></aside>
+  <button id="eyes" aria-label="按住用它的眼睛看">眼睛</button>
+  <div id="stick"><i></i></div><button id="leap" aria-label="按住蹲下蓄力，松开扑出">扑</button>
+</section>
+<div id="floaters"></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
