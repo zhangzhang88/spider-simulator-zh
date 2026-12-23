@@ -1,0 +1,123 @@
+@import '@fontsource/fraunces/latin-800.css';
+@import '@fontsource/fraunces/latin-600-italic.css';
+@import '@fontsource/barlow/latin-500.css';
+@import '@fontsource/barlow/latin-700.css';
+:root{--butter:#ffd98a;--paper:#fff6e6;--ink:#1a0f08;--jam:#b3261a;--pad:clamp(20px,5.4vw,104px);
+--spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1);
+color:var(--paper);font:500 16px/1.4 Barlow,system-ui,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--ink);touch-action:none;overscroll-behavior:none}
+#world{cursor:grab;position:fixed;inset:0;width:100%;height:100%;display:block}
+#shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(90deg,#140a05e0,#140a0590 30%,transparent 62%);transition:opacity .7s;opacity:1}
+[data-screen=play] #shade{opacity:0}
+#menu{position:fixed;left:var(--pad);top:50%;width:min(29rem,calc(100vw - 2*var(--pad)));transform:translateY(-50%);transition:transform .8s var(--spring),opacity .3s}
+[data-screen=play] #menu{transform:translate(-40px,-50%);opacity:0;pointer-events:none}
+h1{font:800 clamp(56px,8vw,126px)/.9 Fraunces,Georgia,'Songti SC','SimSun',serif;letter-spacing:-.05em;margin-left:-.04em;text-shadow:0 .03em .4em #0007}h1 span,h1 em{display:block;width:max-content}
+h1 em{font-weight:600;font-size:.74em;color:var(--butter);letter-spacing:-.045em;line-height:1.02;margin-top:.12em}
+.round h1{font-size:clamp(52px,5.6vw,90px)}
+#story{font-size:clamp(17px,1.35vw,21px);max-width:24em;margin:1em 0 1.15em;white-space:pre-line;text-shadow:0 1px 10px #000a}
+/* Buttons are as big as their words: 9px at each side, the capitals centred by their own height. */
+#play,#open,#back,#again{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0 9px;border:0;border-radius:5px;font:700 15px/1 Barlow,'PingFang SC','Microsoft YaHei',sans-serif;white-space:nowrap;cursor:pointer}#play span,#open span,#back span,#again span{text-box:trim-both cap alphabetic}
+#play{position:relative;background:var(--butter);color:var(--ink)}
+#play:hover:enabled{transform:scale(1.035)}#play:active:enabled{transform:scale(.97)}
+#play span{position:relative;z-index:1;display:inline-block}
+#go{position:relative;display:flex;gap:6px;align-items:center}
+/* While the room comes in, a line of silk is pulled across. When it is there the line lets go and the buttons spring up. */
+#go>button{transition:transform .6s var(--spring),opacity .3s,background .25s,color .25s}#go:not(.ready)>button{opacity:0;transform:translateY(12px) scale(.94);pointer-events:none}#go.ready>#open{transition-delay:.07s}#go.ready.up>#open{transition-delay:0s}
+#wait{position:absolute;left:0;top:0;height:28px;width:min(19rem,100%);display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s var(--spring),opacity .22s;text-shadow:0 1px 8px #000a}.ready #wait{opacity:0;transform:translateY(-10px);pointer-events:none}
+#wait p{position:relative;display:flex;justify-content:space-between;font-size:15px;line-height:18px}#stage{display:inline-block}#percent{color:var(--butter);font-variant-numeric:tabular-nums}
+#line{position:relative;height:6px}#line:before,#thread{content:"";position:absolute;left:0;right:0;top:2px;height:2px;border-radius:1px;background:#fff6e61f}#thread{background:linear-gradient(90deg,#ffd98a80,var(--butter));transform:scaleX(0);transform-origin:left}
+#bead{position:absolute;left:-3px;top:0;width:6px;height:6px;border-radius:50%;background:#fff3d6;box-shadow:0 0 12px 2px #ffd98a90}
+#again[hidden]{display:none}#open,#back,#prev,#next,#again{border:0;border-radius:5px;background:#fff6e617;color:var(--paper);cursor:pointer;backdrop-filter:blur(10px);transition:transform .5s var(--spring),background .25s,opacity .3s;white-space:nowrap}
+#open b{color:var(--butter);margin-left:6px;font-variant-numeric:tabular-nums;display:inline-block;text-box:trim-both cap alphabetic}
+:is(#open,#back,#prev,#next,#again):hover:enabled{background:#fff6e62b}:is(#open,#back,#prev,#next,#again):active:enabled{transform:scale(.95)}
+#notes{position:fixed;left:var(--pad);top:50%;width:min(26rem,calc(100vw - 2*var(--pad)));transform:translate(-40px,-50%);opacity:0;pointer-events:none;transition:transform .8s var(--spring),opacity .3s}
+[data-screen=notes] #notes{transform:translateY(-50%);opacity:1;pointer-events:auto}[data-screen=notes] #menu{transform:translate(-40px,-50%);opacity:0;pointer-events:none}
+#page{font-size:15px;color:#fff6e6b8}#figure{font:800 clamp(44px,5.4vw,84px)/.95 Fraunces,'Songti SC','SimSun',serif;letter-spacing:-.045em;color:var(--butter);margin:.12em 0 .3em -.03em;text-shadow:0 .03em .4em #0007}
+#fact{font:600 clamp(22px,1.9vw,30px)/1.1 Fraunces,'Songti SC','SimSun',serif;margin-bottom:.45em}#words{font-size:clamp(16px,1.3vw,20px);min-height:1.4em;text-wrap:pretty;text-shadow:0 1px 10px #000a}#source{font-size:13px;color:#fff6e699;margin:10px 0 18px}#source:empty{margin-top:0}
+#notes.locked #figure{display:none}#notes.locked #page{margin-bottom:10px}#figure,#fact,#words{transition:color .3s}
+#turn{display:flex;align-items:center;gap:8px}#prev,#next{width:28px;height:28px;padding:0;display:grid;place-items:center}#turn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#marks{display:flex;flex:1 1 0;min-width:0}#marks button{flex:1 1 0;min-width:0;height:28px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}#marks i{width:5px;height:5px;border-radius:50%;background:#fff6e64d;transition:transform .5s var(--spring),background .3s}#marks .have i{background:var(--butter)}#marks .now i{transform:scale(1.9);background:var(--paper)}#marks .have.now i{background:#ffe9b8}#marks button:hover i{transform:scale(1.5)}
+.swap{animation:swap .55s var(--spring) .07s backwards}@keyframes swap{from{transform:translateY(.45em);opacity:0}}.gone{position:absolute!important;margin:0!important;pointer-events:none;animation:gone .16s ease-in forwards}@keyframes gone{to{transform:translateY(-8px);opacity:0}}
+button:focus-visible{outline:none;filter:brightness(1.14) saturate(.85);transform:translateY(-2px)}
+#keys{display:grid;gap:6px;margin-top:16px;font-size:15px;color:#fff6e6d9;text-shadow:0 1px 8px #000a}#keys .desk{display:flex;flex-wrap:wrap;gap:4px 18px}
+#maker{position:fixed;left:var(--pad);bottom:max(26px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;padding:5px 9px 5px 6px;margin-left:-6px;border-radius:7px;color:#fff6e6cc;font-size:14px;text-decoration:none;text-shadow:0 1px 8px #000a;transition:transform .8s var(--spring),opacity .3s,background .25s}#maker b,#maker svg{color:var(--paper)}#maker[href]:hover,#maker:focus-visible{background:#fff6e61f;outline:none}#maker[href]:active{transform:scale(.96)}
+[data-screen=play] #maker,[data-screen=notes] #maker{transform:translateX(-40px);opacity:0;pointer-events:none}
+kbd{font:700 13px Barlow,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--butter);margin-right:4px}.touch{display:none}
+#results{display:none;grid-auto-flow:column;justify-content:start;align-items:end;gap:4px clamp(18px,1.7vw,28px);margin:0 0 20px;white-space:nowrap}#results.show{display:grid}
+#results div{animation:rise .6s var(--spring) backwards;animation-delay:calc(var(--i)*55ms + 120ms)}@keyframes rise{from{transform:translateY(18px);opacity:0}}
+#results div{display:flex;flex-direction:column-reverse}#results dt{font-size:13px;color:#fff6e6b8}#results dd{font:800 28px/1.05 Fraunces,'Songti SC','SimSun',serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}#results div:first-child dd{font-size:44px;color:var(--butter)}
+#corner{position:fixed;z-index:4;top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));display:flex;gap:6px}
+#corner button{width:28px;height:28px;padding:0;border:0;border-radius:5px;background:#1a0f0855;backdrop-filter:blur(12px);color:inherit;display:grid;place-items:center;cursor:pointer;transition:transform .5s var(--spring),opacity .3s,background .2s}
+#corner button:hover{background:#1a0f0890}#corner button:active{transform:scale(.9)}#corner svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#corner path{transition:opacity .25s,transform .5s var(--spring);transform-origin:18px 12px}.wave{opacity:0;transform:scale(.6)}[aria-pressed=true] .wave{opacity:1;transform:none}[aria-pressed=true] .cross{opacity:0;transform:scale(.4)}
+#pause{order:-1;opacity:0;transform:scale(.6);pointer-events:none}[data-screen=play] #pause{opacity:1;transform:none;pointer-events:auto}
+#hud{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .4s}[data-screen=play] #hud{opacity:1}
+#score{position:absolute;left:max(24px,env(safe-area-inset-left));top:18px;font:800 clamp(34px,3.6vw,54px)/1 Fraunces,'Songti SC','SimSun',serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em;text-shadow:0 2px 16px #0009;display:flex;align-items:baseline;gap:12px}
+#points{display:inline-block}#combo{font:700 20px Barlow;color:var(--butter);letter-spacing:0;transform:scale(0);opacity:0;transform-origin:left 70%;transition:transform .5s var(--spring),opacity .25s}#combo.on{transform:none;opacity:1}
+.bump{animation:bump .5s var(--spring)}@keyframes bump{from{transform:scale(1.35)}}
+#clock{position:absolute;top:16px;left:50%;width:56px;height:56px;margin-left:-28px;display:grid;place-items:center;text-shadow:0 1px 8px #000b}#clock svg{position:absolute;inset:0;transform:rotate(-90deg);fill:#1a0f0855;stroke-width:2.5;stroke:#fff3}#ring{fill:none;stroke:var(--butter);stroke-dasharray:1;stroke-linecap:round;transition:stroke .4s}#time{font:700 20px Barlow;font-variant-numeric:tabular-nums;position:relative}
+#clock.late #ring{stroke:#ff6a4d}#clock.late{animation:late 1s infinite var(--spring)}@keyframes late{from{transform:scale(1.14)}}
+#toast{position:absolute;top:max(19%,136px);left:50%;transform:translate(-50%,14px) scale(.9);opacity:0;font:600 italic clamp(24px,2.8vw,42px)/1 Fraunces,'Songti SC','SimSun',serif;color:var(--butter);text-shadow:0 2px 18px #000c;white-space:nowrap;transition:transform .55s var(--spring),opacity .22s}#toast.on{transform:translate(-50%,0);opacity:1}#toast.bad{color:#ff8a6a}
+#hint{position:absolute;top:84px;left:50%;transform:translate(-50%,-10px);opacity:0;padding:7px 12px;border-radius:7px;background:#1a0f0880;backdrop-filter:blur(10px);font-size:16px;white-space:nowrap;transition:transform .6s var(--spring),opacity .3s}#hint.on{transform:translate(-50%,0);opacity:1}
+#reticle,#prey{position:absolute;left:0;top:0;will-change:transform}
+#reticle:before{content:"";position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:radial-gradient(circle,transparent 45%,#ffe9b8 50%,#ffe9b8 58%,transparent 64%);transform:scale(var(--s,0));opacity:var(--o,0);transition:transform .45s var(--spring),opacity .2s}
+#prey i{position:absolute;margin:-26px 0 0 -5px;width:10px;height:8px;background:var(--butter);clip-path:polygon(0 0,100% 0,50% 100%);opacity:var(--o,0);transition:opacity .3s;transform:rotate(var(--r,0deg))}
+#prey.close i{animation:close .5s infinite alternate ease-in-out}@keyframes close{to{translate:0 -5px}}
+#lab{position:absolute;left:max(24px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));width:228px;padding:11px 13px;border-radius:9px;background:#1a0f088c;backdrop-filter:blur(14px);transform:translateY(24px) scale(.96);transform-origin:left bottom;opacity:0;transition:transform .6s var(--spring),opacity .3s}#lab.on{transform:none;opacity:1}
+#labTitle{font:600 italic 17px/1.1 Fraunces,'Songti SC','SimSun',serif;color:var(--butter);margin-bottom:7px}#lab dl div{display:flex;justify-content:space-between;line-height:1.5}#lab dt{color:#fff6e6b8;font-size:14px}#lab dd{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+#path{font:600 italic 15px/1.2 Fraunces,'Songti SC','SimSun',serif;font-variant-numeric:tabular-nums;margin-top:7px;color:#fff6e6d9}#why{font-size:14px;line-height:1.3;margin-top:7px;color:#fff6e6d9;text-wrap:pretty}
+#card{position:absolute;right:max(24px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));width:min(348px,calc(100vw - 48px));padding:13px 15px;border-radius:9px;background:#1a0f08a6;backdrop-filter:blur(14px);transform:translateX(40px) scale(.96);transform-origin:right bottom;opacity:0;transition:transform .7s var(--spring),opacity .3s}#card.on{transform:none;opacity:1}
+#cardFigure{display:block;font:800 27px/1 Fraunces,'Songti SC','SimSun',serif;letter-spacing:-.03em;color:var(--butter)}#card strong{font:600 italic 18px/1.2 Fraunces,'Songti SC','SimSun',serif;display:block;margin:3px 0 5px}#card p{font-size:15px;line-height:1.36;text-wrap:pretty}
+#eyes{display:none}
+#floaters{position:fixed;inset:0;pointer-events:none}#floaters b{position:absolute;margin:-.7em 0 0 -1em;font:800 26px Fraunces,'Songti SC','SimSun',serif;color:var(--butter);text-shadow:0 2px 12px #000b;animation:float .95s cubic-bezier(.2,.8,.3,1) forwards}@keyframes float{0%{transform:scale(.3);opacity:0}18%{transform:scale(1.2);opacity:1}30%{transform:scale(1)}70%{opacity:1}100%{transform:translateY(-58px);opacity:0}}
+#stick,#leap{display:none}
+/* The finger target reaches past the button, the button itself stays small. */
+@media(pointer:coarse){#play,#open,#back,#prev,#next,#again{height:32px}#prev,#next{width:32px}#marks button{height:32px}#wait{height:32px}:is(#open,#back,#prev,#next,#play,#again,#corner button){position:relative}:is(#open,#back,#prev,#next,#play,#again,#corner button):after{content:"";position:absolute;inset:-7px -3px}#keys .desk{display:none}#keys .touch{display:block}
+#stick{display:block;position:absolute;left:max(26px,env(safe-area-inset-left));bottom:max(30px,env(safe-area-inset-bottom));width:112px;height:112px;border-radius:50%;background:#1a0f0855;backdrop-filter:blur(6px);pointer-events:auto}#stick i{position:absolute;left:34px;top:34px;width:44px;height:44px;border-radius:50%;background:#fff6e6d0}
+#leap{display:block;position:absolute;right:max(26px,env(safe-area-inset-right));bottom:max(36px,env(safe-area-inset-bottom));width:96px;height:96px;border:0;border-radius:18px;background:#ffd98ae0;color:var(--ink);font:700 18px Barlow;pointer-events:auto;transition:transform .4s var(--spring)}#leap.down{transform:scale(.9)}#eyes{display:block;position:absolute;right:max(26px,env(safe-area-inset-right));bottom:calc(max(36px,env(safe-area-inset-bottom)) + 108px);width:96px;height:40px;border:0;border-radius:10px;background:#1a0f0880;backdrop-filter:blur(8px);color:var(--paper);font:700 16px Barlow;pointer-events:auto;transition:transform .4s var(--spring)}#eyes.down{transform:scale(.9)}
+#lab{bottom:auto;top:112px;width:176px;padding:8px 11px}#path{display:none}#card{bottom:auto;top:112px;padding:10px 12px;width:min(300px,calc(100vw - 48px))}#card p{font-size:14px}[data-screen=menu] #eyes{pointer-events:none}
+#hint{top:84px;white-space:normal;width:max-content;max-width:80vw;text-align:center}
+[data-screen=loading] #stick,[data-screen=menu] #stick,[data-screen=menu] #leap{pointer-events:none}}
+@media(max-aspect-ratio:1/1){#menu{top:auto;bottom:max(34px,env(safe-area-inset-bottom));transform:none}[data-screen=play] #menu{transform:translateY(40px)}#notes{top:auto;bottom:max(34px,env(safe-area-inset-bottom));transform:translateY(40px)}[data-screen=notes] #notes{transform:none}[data-screen=notes] #menu{transform:translateY(40px)}#hint{top:112px}#lab,#card{top:156px;bottom:auto}#toast.low{top:max(40%,330px)}#shade{background:linear-gradient(0deg,#140a05f0,#140a05b0 36%,transparent 70%)}h1{font-size:18.5vw}.round h1{font-size:15vw}#menu{bottom:max(66px,calc(env(safe-area-inset-bottom) + 46px))}#maker{bottom:max(20px,env(safe-area-inset-bottom))}#score{top:62px}}
+@media(max-height:620px) and (min-aspect-ratio:1/1){#lab,#card{bottom:auto;top:62px}#lab{width:166px;padding:8px 11px}#card{width:min(272px,38vw);padding:10px 12px}#cardFigure{font-size:22px}#card strong{font-size:16px;margin:2px 0 3px}#card p{font-size:13px;line-height:1.32}}
+/* A phone on its side: the note stays above the buttons, the numbers stand beside the stick and the hint takes the free strip between the thumbs. */
+@media(max-height:480px) and (pointer:coarse) and (min-aspect-ratio:1/1){#eyes{right:calc(max(26px,env(safe-area-inset-right)) + 108px);bottom:max(36px,env(safe-area-inset-bottom))}
+#card{top:56px;width:min(280px,43vw);display:flex;flex-wrap:wrap;column-gap:9px;align-items:baseline}#card>div{display:contents}#card p{width:100%;font-size:13px}
+#hint{top:auto;bottom:max(36px,env(safe-area-inset-bottom));max-width:calc(100vw - 480px);font-size:15px;transform:translate(-50%,10px)}#toast.low{top:56%}}
+@media(max-height:385px) and (pointer:coarse) and (min-aspect-ratio:1/1){#lab,body.arcade #lab{left:172px;top:76px}#toast,#toast.low{top:65%}}
+/* After a round on a phone or in a low window: the help makes way for the results, and upright the score takes a line of its own. */
+@media(pointer:coarse),(max-height:480px){#results.show~#keys{display:none}}
+@media(max-aspect-ratio:1/1){#results.show{display:flex;flex-wrap:wrap;gap:10px 18px}#results div:first-child{flex-basis:100%}#results dd{font-size:26px}}
+@media(max-width:350px){#go{gap:4px}#go>button{padding:0 6px;font-size:14px}}
+@media(max-height:560px){#maker{left:auto;right:16px;bottom:14px}}
+@media(max-height:480px){h1,.round h1{font-size:46px}#story{margin:.6em 0;font-size:15px}#keys{margin-top:10px}}
+/* A game page on a phone gives the game a box about 230px high. The title takes one line there and everything still fits. */
+@media(max-height:330px){#menu,#notes{top:12px;bottom:auto;transform:none}[data-screen=play] #menu,[data-screen=notes] #menu,#notes{transform:translateX(-40px)}[data-screen=notes] #notes{transform:none}
+h1,.round h1{font-size:34px;display:flex;align-items:baseline;gap:.22em}#story{margin:.35em 0 .6em;font-size:14px;line-height:1.3}#keys{margin-top:8px;font-size:13px;line-height:1.3;max-width:23rem}#results{margin-bottom:8px}#results div:first-child dd{font-size:32px}#results dd{font-size:22px}
+#figure{font-size:32px;margin:.05em 0 .15em -.03em}#fact{font-size:18px;margin-bottom:.25em}#words{font-size:14px;line-height:1.3}#source{margin:4px 0 8px}#maker{bottom:6px;right:10px;font-size:13px}
+#clock{top:10px;width:44px;height:44px;margin-left:-22px}#score{top:14px;font-size:28px}#hint{top:60px;font-size:14px;padding:5px 10px}#stick{transform:scale(.8);transform-origin:left bottom;left:14px;bottom:14px}#leap,#eyes{right:14px;bottom:14px}#leap{width:78px;height:78px}#eyes{bottom:98px;width:78px;height:34px}}
+@media(max-height:330px) and (pointer:coarse) and (min-aspect-ratio:1/1){#eyes{right:100px;bottom:14px}#card{top:50px;right:14px}#lab,body.arcade #lab{left:150px;top:58px;width:150px}#toast,#toast.low{top:71%}#hint{top:auto;bottom:14px;font-size:14px;max-width:calc(100vw - 372px)}}
+/* The game page's own small box: a note is its headline only, the rest waits in the notebook. */
+@media(max-height:330px) and (max-width:480px) and (pointer:coarse){#eyes{right:14px;bottom:98px}#lab{display:none}#hint{max-width:calc(100vw - 224px)}#card{top:56px;width:220px;padding:4px 9px}#card p{display:none}#cardFigure{font-size:17px}#card strong{font-size:13px;line-height:1.1;margin:0}#toast,#toast.low{top:103px;font-size:17px}}
+@media(max-height:330px) and (max-width:480px){#results.show{display:flex;flex-wrap:wrap;gap:2px 9px;margin-right:-12px}#results dt{font-size:12px}#results dd{font-size:16px}#results div:first-child dd{font-size:23px}}
+@media(max-height:225px){#menu,#notes{top:8px}#figure{font-size:26px}#fact{font-size:16px;margin-bottom:.15em}#words{font-size:13px;line-height:1.25}#source{margin:2px 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}#menu,#notes,#lab,#card,#toast,#hint{transition:opacity .3s!important}}
+/* The players at a shared table, and a name over each spider. The note takes the same place while it is up. */
+#rivals{position:fixed;z-index:3;top:calc(max(16px,env(safe-area-inset-top)) + 42px);right:max(16px,env(safe-area-inset-right));list-style:none;margin:0;padding:8px 11px;border-radius:9px;background:#1a0f0880;backdrop-filter:blur(12px);font-size:15px;line-height:1.45;opacity:0;transition:opacity .3s;pointer-events:none}
+#rivals:empty{display:none!important}:is([data-screen=menu],[data-screen=play],[data-screen=pause],[data-screen=over]) #rivals{opacity:1}
+#rivals li{display:flex;align-items:center;gap:7px}#rivals i,.tag i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--c)}#rivals span{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#rivals b{margin-left:auto;padding-left:12px;font-variant-numeric:tabular-nums}#rivals .me{color:var(--butter)}#rivals .out{opacity:.5}
+.tag{position:fixed;left:0;top:0;display:flex;align-items:center;gap:5px;font:600 13px Barlow,'PingFang SC','Microsoft YaHei',sans-serif;text-shadow:0 1px 6px #000c;pointer-events:none;white-space:nowrap;transition:opacity .25s;opacity:0}
+@media(pointer:coarse){#rivals{font-size:13px;padding:5px 9px}#rivals span{max-width:5.5em}}
+#rivals.off{opacity:0!important}@media(pointer:coarse),(max-height:620px){body:has(#card.on) #rivals{opacity:0}}
+/* Where a phone is short of room the list is dots and scores, the names stand over the spiders. It fades to its other place between a round and the menu. */
+@media(pointer:coarse) and (max-aspect-ratio:1/1){#rivals span{display:none}#rivals b{padding-left:0}#rivals.playing{top:172px}}
+@media(max-height:385px) and (pointer:coarse){#rivals:not(.playing) span{display:none}#rivals:not(.playing) b{padding-left:0}}
+@media(max-height:330px) and (max-width:480px) and (pointer:coarse){#rivals{top:48px;right:14px;padding:3px 8px;font-size:12px;line-height:13px}#rivals span{display:none}#rivals b{padding-left:0}#rivals.playing{top:46px;padding:3px 8px;line-height:14px;display:grid;grid:repeat(3,auto)/auto-flow;column-gap:9px}#rivals.playing li{gap:4px}[data-screen=pause] #rivals{opacity:0}
+[data-screen=over] #rivals{top:auto;right:auto;bottom:8px;left:var(--pad);display:grid;grid:repeat(2,auto)/auto-flow;column-gap:7px;line-height:13px}[data-screen=over] #rivals li{gap:4px}}
+@media(max-height:225px) and (pointer:coarse){body:not([data-screen=over]) #rivals:not(.playing){top:45px}[data-screen=over] #rivals,#rivals,#rivals.playing{padding:2px 7px;font-size:11px;line-height:12px}#rivals.playing{top:53px;grid-template-rows:repeat(2,auto);column-gap:6px}[data-screen=over] #rivals{padding:2px 5px;column-gap:4px}[data-screen=over] #rivals li{gap:3px}}
+/* Open Web Arcade keeps its own small button in the top left corner. */
+.arcade #score{margin-top:36px}@media(max-height:620px) and (min-aspect-ratio:1/1){.arcade #lab{top:98px}}@media(max-aspect-ratio:1/1){.arcade #score{margin-top:0}}@media(max-aspect-ratio:1/1) and (max-width:350px){#score{top:74px}#lab,#card{top:174px}#toast.low{top:350px}}
+/* On a narrow screen there is room for one panel: the numbers step aside while a note is up. */
+@media(max-aspect-ratio:1/1){#hud:has(#leap.down) #card.on{opacity:0;transform:translateX(40px) scale(.96)}#hud:has(#card.on):not(:has(#leap.down)) #lab{opacity:0;transform:translateY(24px) scale(.96)}}
+:is([data-screen=menu],[data-screen=notes],[data-screen=over]) #menu,#notes{cursor:grab}[data-screen=play] #world,[data-screen=pause] #world{cursor:default}.turning,.turning *{cursor:grabbing!important}
