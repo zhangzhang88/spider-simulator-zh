@@ -1,0 +1,80 @@
+{
+  "asset": "pot_enamel_01",
+  "name": "Pot Enamel 01",
+  "source": "https://polyhaven.com/a/pot_enamel_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    262.93012499809265,
+    180.4744154214859,
+    178.26278507709503
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/pot_enamel_01/pot_enamel_01_2k.gltf",
+      "bytes": 4018,
+      "sha256": "8a3be956ce81841cc5bcb54f37087a3745fefa8ef7a63964611938f812426907"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/pot_enamel_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_diff_2k.jpg",
+      "bytes": 1950047,
+      "sha256": "c269317af0bb2ca32a3ff0a53bbf85806063d68883f4c9c4202f816d9343ea79",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/pot_enamel_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_nor_gl_2k.jpg",
+      "bytes": 1902299,
+      "sha256": "2210d30c882ab6f76d5013c91c47e437b8b17468104791a3fb06f9aa2c371e9c",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/pot_enamel_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_arm_2k.jpg",
+      "bytes": 1776502,
+      "sha256": "6621c0caba158b53ba9b16518b3a8095461b85c1861348d44556ef6f0a191866",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "pot_enamel_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pot_enamel_01/pot_enamel_01.bin",
+      "bytes": 270448,
+      "sha256": "134771c9f71269f791ad9e52910f25542e94b5e83adff1c9acc620c93d486d13"
+    }
+  ],
+  "download_bytes": 5903314,
+  "materials": [
+    {
+      "name": "pot_enamel_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "3bbb73ae3a90d71d5ca43913bba5d0823c599fad5deb229af5ce91a1eaa0005a"
+  }
+}

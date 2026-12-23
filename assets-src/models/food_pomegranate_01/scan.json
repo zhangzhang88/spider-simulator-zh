@@ -1,0 +1,80 @@
+{
+  "asset": "food_pomegranate_01",
+  "name": "Food Pomegranate 01",
+  "source": "https://polyhaven.com/a/food_pomegranate_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Oliver Harries": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    114.2711341381073,
+    115.35424366593361,
+    114.9565652012825
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/food_pomegranate_01/food_pomegranate_01_2k.gltf",
+      "bytes": 2761,
+      "sha256": "7f8b3a1db78987fac099ddc193149dbd055b0741fd9fb1e8ce9de5e2b0b11b5d"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_pomegranate_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_pomegranate_01/food_pomegranate_01_nor_gl_2k.jpg",
+      "bytes": 358473,
+      "sha256": "a12c46a477bce0790fecac6192fe65f5251dbb244aa0c308aed4114c9dc25b09",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_pomegranate_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_pomegranate_01/food_pomegranate_01_diff_2k.jpg",
+      "bytes": 616726,
+      "sha256": "5c840aa6a4c0b6d5d3bb65ebc328d0e79738df2caadf84cdb3921690da88a5e1",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "food_pomegranate_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/food_pomegranate_01/food_pomegranate_01.bin",
+      "bytes": 195828,
+      "sha256": "29df7ac780b968c82958f881dba50837811c6d0b428db5099ba3f418969a1951"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_pomegranate_01_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_pomegranate_01/food_pomegranate_01_rough_2k.jpg",
+      "bytes": 493760,
+      "sha256": "d123e7d2f79a96bd46674abd7a65db927ee28d222211d3f6d27aedb3ca44702d",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 1667548,
+  "materials": [
+    {
+      "name": "food_pomegranate_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "091f3e637a283cb75ae11d36a0a550d741f0fc58658df38a7e0ac5bfa915fffc"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "asset": "ceramic_vase_02",
+  "name": "Ceramic Vase 02",
+  "source": "https://polyhaven.com/a/ceramic_vase_02",
+  "provider": "Poly Haven",
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    219.83815729618073,
+    221.4527726173401,
+    309.2874630820006
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/ceramic_vase_02/ceramic_vase_02_2k.gltf",
+      "bytes": 2716,
+      "sha256": "a9ceea3a2fd13b35919c9e7854ac1d71704734741fdf83a4bd846b33a13ea959"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/ceramic_vase_02_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_nor_gl_2k.jpg",
+      "bytes": 798697,
+      "sha256": "5a47333a3141f292d5d0847bb59b6144cb02a6abe6ccaeee381e483616acbc6a",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/ceramic_vase_02_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_rough_2k.jpg",
+      "bytes": 666816,
+      "sha256": "f20dbcf1d1958b65ce4a969e07208ec0cf022fa9a7b5ac2e64830323b32fb558",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/ceramic_vase_02_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_diff_2k.jpg",
+      "bytes": 364783,
+      "sha256": "ae92b846c8ecf1933f55068920ed1f35930f075191ec33eab19068cd92e2c2cb",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "ceramic_vase_02.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ceramic_vase_02/ceramic_vase_02.bin",
+      "bytes": 293776,
+      "sha256": "b8e13a9fc140b563526afd11bb233d3a838f03abc779824504d89186dfaacd3a"
+    }
+  ],
+  "download_bytes": 2126788,
+  "materials": [
+    {
+      "name": "ceramic_vase_02",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "d3905c7a21f1f8a0a57cd137c99754a76031f0d0327412617aac2b3a8a2efc1c"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "asset": "painted_wooden_shelves",
+  "name": "Painted Wooden Shelves",
+  "source": "https://polyhaven.com/a/painted_wooden_shelves",
+  "provider": "Poly Haven",
+  "authors": {
+    "Kirill Sannikov": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    511.115700006485,
+    367.09491535348883,
+    1125.072093855124
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/painted_wooden_shelves/painted_wooden_shelves_2k.gltf",
+      "bytes": 2858,
+      "sha256": "340b722222e0074df89c504d5dc4a49f2978a165051c40514e925d732f2658ef"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/painted_wooden_shelves_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_shelves/painted_wooden_shelves_nor_gl_2k.jpg",
+      "bytes": 3626263,
+      "sha256": "141683fbda8e3995e52e71ced621565b29dfb629890fec63d313dd38f45e2602",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/painted_wooden_shelves_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_shelves/painted_wooden_shelves_arm_2k.jpg",
+      "bytes": 2626989,
+      "sha256": "221c8fb3db7fb9c1fce42a2a91dd82dc44058263d62e874ea88a80e39916e014",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "painted_wooden_shelves.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_shelves/painted_wooden_shelves.bin",
+      "bytes": 20680,
+      "sha256": "894c032cda1c5668014c87b15ddcc42bccaede15e369e59f628d5219d38edf5f"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/painted_wooden_shelves_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_shelves/painted_wooden_shelves_diff_2k.jpg",
+      "bytes": 2074155,
+      "sha256": "eb6ce67975168d1f850c991747108d6444aab2680dd6d7e15d69512da4d6c197",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 8350945,
+  "materials": [
+    {
+      "name": "painted_wooden_shelves",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "9668f9925544a1fbccf1d95f6e276dd83effda8b50efb0772bcfc2939b6926d4"
+  }
+}

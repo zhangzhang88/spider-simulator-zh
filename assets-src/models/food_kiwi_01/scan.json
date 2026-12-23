@@ -1,0 +1,80 @@
+{
+  "asset": "food_kiwi_01",
+  "name": "Food Kiwi 01",
+  "source": "https://polyhaven.com/a/food_kiwi_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Oliver Harries": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    69.51959803700447,
+    68.62715631723404,
+    90.06310164477327
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/food_kiwi_01/food_kiwi_01_2k.gltf",
+      "bytes": 2693,
+      "sha256": "c39e21d3fd5f306bc072bd4fe9a05a80e64e0af90c877948f40cfd9f7daf719e"
+    },
+    {
+      "role": "dependency",
+      "path": "food_kiwi_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/food_kiwi_01/food_kiwi_01.bin",
+      "bytes": 184504,
+      "sha256": "2349d262bb9207f4316d74f3ef69999db99c6c6be67a5818a1104ade6ef6a1d4"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_kiwi_01_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_kiwi_01/food_kiwi_01_rough_2k.jpg",
+      "bytes": 849761,
+      "sha256": "21b326f74c38ba8e7e04b2f7d2cb6b94d59d3509b14ef8f39eb9e870602151a9",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_kiwi_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_kiwi_01/food_kiwi_01_diff_2k.jpg",
+      "bytes": 844766,
+      "sha256": "20e9581f83bfc68ba4b54bad2e59b600beacf4ca2e28cbdb3dd80b4f777f0a58",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/food_kiwi_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/food_kiwi_01/food_kiwi_01_nor_gl_2k.jpg",
+      "bytes": 644039,
+      "sha256": "da001905e9a922ce257b254e16ef89723603d826057a15cbb63be2d06904925c",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 2525763,
+  "materials": [
+    {
+      "name": "food_kiwi_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "45cfcdeaed5c952678d47bed1c2335f8530b40cf3770c2ab1a9c9dbda0516915"
+  }
+}

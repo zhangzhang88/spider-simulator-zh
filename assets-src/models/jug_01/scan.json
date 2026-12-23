@@ -1,0 +1,80 @@
+{
+  "asset": "jug_01",
+  "name": "Jug 01",
+  "source": "https://polyhaven.com/a/jug_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    275.3216624259949,
+    167.5262302160263,
+    211.31345149478875
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/jug_01/jug_01_2k.gltf",
+      "bytes": 2612,
+      "sha256": "4ac09cde8eae1f4f338430833f62eba5619b74eb8f9d0c72a292247fcdd9fc63"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/jug_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/jug_01/jug_01_nor_gl_2k.jpg",
+      "bytes": 403384,
+      "sha256": "25cf8bcc5100126741496b42104eac50369016692892403826f8c9c804df6254",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/jug_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/jug_01/jug_01_arm_2k.jpg",
+      "bytes": 2600319,
+      "sha256": "d6e7bbe6c0bb3c1fa2ba7d13d587bded40ef76275d19ad2c7b59076e271ba7d6",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "jug_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/jug_01/jug_01.bin",
+      "bytes": 137084,
+      "sha256": "2dd3772547ae41cc7beeaa5f002e741cfe2c014ed4717731c5076810154bedb9"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/jug_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/jug_01/jug_01_diff_2k.jpg",
+      "bytes": 1686960,
+      "sha256": "23582ddf55627f7920ce32edc14f465f67aa938d3fde0247f4564278c00211b1",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 4830359,
+  "materials": [
+    {
+      "name": "jug_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "ca2467e354dc995588b832f1ad6b0c472430730a4b94e43a552bb44142001832"
+  }
+}
