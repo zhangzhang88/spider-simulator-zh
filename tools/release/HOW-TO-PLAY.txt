@@ -1,0 +1,14 @@
+Spider Simulator
+
+Browsers do not load games straight from a folder, so start the small server in this one.
+
+With Node.js 18 or newer:
+  node play.mjs
+The game opens in your browser.
+
+With Python instead:
+  python3 -m http.server 5188
+Then open http://localhost:5188
+
+Source: https://github.com/marginsystems/spider-simulator
+Code is MIT. Asset credits are in credits.txt.
