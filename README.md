@@ -2,7 +2,7 @@
 
 你是一只跳蛛，在一张巨大的早餐桌上抓苍蝇，赶在闹钟把「巨人」吵醒之前多抓几只。WASD 爬行，按住 Shift 潜行，按住空格蓄力、松开扑出；停太久小心苍蝇拍。手机触屏也能玩。
 
-- **在线试玩**：（部署后补地址）
+- **在线试玩**：https://statuesque-otter-7a8ece.netlify.app/
 - **本地运行**：`node scripts/prepare-assets.mjs && npm ci && npm run build`，再用任意静态服务器托管 `dist/`；或 `npm run dev` 开发模式。
 - 本仓库只含文本源码，二进制场景资产构建时由 `scripts/prepare-assets.mjs` 从原仓库下载（见 AGENTS.md）。
 
