@@ -1,0 +1,120 @@
+{
+  "asset": "book_encyclopedia_set_01",
+  "name": "Book Encyclopedia Set 01",
+  "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "John Malcolm": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    551.2974057346582,
+    163.06233406066895,
+    237.41818653931634
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_2k.gltf",
+      "bytes": 55011,
+      "sha256": "6c8c76560ca8e3c28516c0831545db903111bea069ce569579c2848a2e781bed"
+    },
+    {
+      "role": "dependency",
+      "path": "book_encyclopedia_set_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+      "bytes": 2547932,
+      "sha256": "bbc726698b6e40ab5537b73e082f7bb4db97b9e6f978f52cdaf763dddc85d9ba"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_paper_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_diff_2k.jpg",
+      "bytes": 302108,
+      "sha256": "507a75738825e1d9dd78dfc8f32441db67c0b1e7b116c044b47c7b9116194241",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_paper_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_nor_gl_2k.jpg",
+      "bytes": 566133,
+      "sha256": "5fdcfc21365bb9ef26e0822cdb27b5add3b4a55fe36a975a2f0fce3d061219d3",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_paper_roughness_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_roughness_2k.jpg",
+      "bytes": 49548,
+      "sha256": "8415728143b9270913ae3d79351400fbd5295bb56e6571ea8c829b68792d9ae4",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_cover_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_arm_2k.jpg",
+      "bytes": 663503,
+      "sha256": "a8586332a573a522619b65ac709f4f513660878d543510c7adf634736cf8dfa9",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_cover_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_nor_gl_2k.jpg",
+      "bytes": 75257,
+      "sha256": "7585385f842380949303eba7250d2ffc23aeeb7e3928dff567d532e9b9452276",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/book_encyclopedia_set_01_cover_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_diff_2k.jpg",
+      "bytes": 423488,
+      "sha256": "b75dd3ba7b39bc57cc3c7118b24c18f2b99a298c72c1955084bc5845ac6f4092",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 4682980,
+  "materials": [
+    {
+      "name": "book_encyclopedia_set_01_cover",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    },
+    {
+      "name": "book_encyclopedia_set_01_paper",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "ecc9e3b577a947b489c47916fab8276db1ca0cb62a9820059805fb7169e99554"
+  }
+}

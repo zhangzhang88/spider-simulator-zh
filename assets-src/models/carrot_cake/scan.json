@@ -1,0 +1,81 @@
+{
+  "asset": "carrot_cake",
+  "name": "Carrot Cake",
+  "source": "https://polyhaven.com/a/carrot_cake",
+  "provider": "Poly Haven",
+  "authors": {
+    "Greg Zaal": "photography",
+    "James Ray Cock": "processing"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    225.42137652635574,
+    225.38353502750397,
+    97.57296415045857
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/carrot_cake/carrot_cake_2k.gltf",
+      "bytes": 2682,
+      "sha256": "b12396657fd0d6d70138c67d51da807dd4db8dc66aa22e170112949e5148419a"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/carrot_cake_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/carrot_cake/carrot_cake_arm_2k.jpg",
+      "bytes": 3753463,
+      "sha256": "16394cf38c71a658f0a2d712131c222b80b43147fd70f9da698687a77f5882f2",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "carrot_cake.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/carrot_cake/carrot_cake.bin",
+      "bytes": 377492,
+      "sha256": "4390df681a8e7d1c1ec8640addb94e422073ccb88d0b1e73971e13cd48bb12cb"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/carrot_cake_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/carrot_cake/carrot_cake_nor_gl_2k.jpg",
+      "bytes": 4502170,
+      "sha256": "1761d9cf8b8d624b73bb34e68c4f8518a960a4d8a2495c3ef39b119e68b1ac93",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/carrot_cake_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/carrot_cake/carrot_cake_diff_2k.jpg",
+      "bytes": 2596480,
+      "sha256": "fc951493885a7d42e9bfb884bd80f0f2a9c4181c65578cfc2e583e827b832521",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 11232287,
+  "materials": [
+    {
+      "name": "carrot_cake",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "5a6c9e3fe92ac091f5fdb574afc500b1f145ed42e6252b2c3684810ff3ceac28"
+  }
+}

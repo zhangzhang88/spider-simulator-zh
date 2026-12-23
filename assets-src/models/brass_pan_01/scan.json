@@ -1,0 +1,80 @@
+{
+  "asset": "brass_pan_01",
+  "name": "Brass Pan 01",
+  "source": "https://polyhaven.com/a/brass_pan_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    191.2703588604927,
+    449.6646225452423,
+    52.509385510347784
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/brass_pan_01/brass_pan_01_2k.gltf",
+      "bytes": 2676,
+      "sha256": "d29a08d054481a9ba388c7103b78165d46e692b9cb24bc3ac858b2c4b3784a33"
+    },
+    {
+      "role": "dependency",
+      "path": "brass_pan_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_pan_01/brass_pan_01.bin",
+      "bytes": 109336,
+      "sha256": "8ece55dcbde3a1f81b9221b4fb0344a802117fa89c39b4ec9718bb1d9cba253f"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/brass_pan_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pan_01/brass_pan_01_nor_gl_2k.jpg",
+      "bytes": 1178554,
+      "sha256": "61e4985caebebdc6dcb2bf79bcd036307c78bd2fd046afe18991d79822622ed7",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/brass_pan_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pan_01/brass_pan_01_diff_2k.jpg",
+      "bytes": 2020753,
+      "sha256": "6c8366d521d76ee94ee785135561462a6996e5e41bfc533e5cf5821bbf347cd3",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/brass_pan_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pan_01/brass_pan_01_arm_2k.jpg",
+      "bytes": 2004998,
+      "sha256": "83da410def20681a91314e39f8787c46f0515e30c477d3cc84df78a36ab7831c",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 5316317,
+  "materials": [
+    {
+      "name": "brass_pan_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "9c039140277051a1699e12b790fced03b841c75f57ebdd9ca0980e61c1a42f97"
+  }
+}

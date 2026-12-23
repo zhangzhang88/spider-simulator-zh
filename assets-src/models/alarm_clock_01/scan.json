@@ -1,0 +1,88 @@
+{
+  "asset": "alarm_clock_01",
+  "name": "Alarm Clock 01",
+  "source": "https://polyhaven.com/a/alarm_clock_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Yann Kervran": "Rigging",
+    "James Ray Cock": "Modeling & Texturing"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    227.71471738815308,
+    168.41959953308105,
+    174.15538430213928
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/alarm_clock_01/alarm_clock_01_2k.gltf",
+      "bytes": 10056,
+      "sha256": "d721cd6a93da98ffe1097fe6089b58ff8a83373b6f8c4f16e3dfdd9080d350e6"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/alarm_clock_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_nor_gl_2k.jpg",
+      "bytes": 1386574,
+      "sha256": "dcb311b01962916dc43faf9e05a96e98e6e632aa4587e9cd4c9961aea2882398",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/alarm_clock_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_diff_2k.jpg",
+      "bytes": 1254506,
+      "sha256": "077228e3132c61f92982c06b74fbb59d3e7164c915cdd41577c556322b163a67",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/alarm_clock_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_arm_2k.jpg",
+      "bytes": 1752727,
+      "sha256": "ad695b48ecbf07767653632463c4c5d794eb47420de5a459e5723d5c2e49714d",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "alarm_clock_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/alarm_clock_01/alarm_clock_01.bin",
+      "bytes": 284408,
+      "sha256": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6"
+    }
+  ],
+  "download_bytes": 4688271,
+  "materials": [
+    {
+      "name": "alarm_clock_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    },
+    {
+      "name": "alarm_clock_01_Glass",
+      "alpha": "BLEND",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "849813c07266af0a039bf934b8a2d32f8a7e2ac0b40bc2426cdebcd2b007e05e"
+  }
+}

@@ -1,0 +1,20 @@
+node_modules
+dist
+assets-src
+.claude
+*.blend
+*.blend1
+media
+__pycache__
+.DS_Store
+.vite
+
+# 二进制资产不进仓库，构建时由 scripts/prepare-assets.mjs 下载
+public/data/*.bin
+public/data/*.glb
+public/data/*.webp
+public/data/phone/*.webp
+public/basis/
+cover.jpg
+docs/pounce.gif
+docs/swatted.jpg
