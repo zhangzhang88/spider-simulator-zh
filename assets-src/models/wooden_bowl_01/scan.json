@@ -1,0 +1,80 @@
+{
+  "asset": "wooden_bowl_01",
+  "name": "Wooden Bowl 01",
+  "source": "https://polyhaven.com/a/wooden_bowl_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "Oliver Harries": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    313.08163702487946,
+    309.1423809528351,
+    93.69255532510579
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_bowl_01/wooden_bowl_01_2k.gltf",
+      "bytes": 2811,
+      "sha256": "9b2aadbd2aed3144cdbc30834052a8dd3536b3756a554cce99e9702c8adeb440"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_bowl_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_01/wooden_bowl_01_nor_gl_2k.jpg",
+      "bytes": 2529776,
+      "sha256": "6e464e49ab13675ef7eab45ad0b32fddf9a3425bf0df58f3a2156bf70be1d938",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "wooden_bowl_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_01/wooden_bowl_01.bin",
+      "bytes": 321052,
+      "sha256": "2659e19ea140aed29edca6761b6ee117e0a488ac14cd32c30fd0f1116f645761"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_bowl_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_01/wooden_bowl_01_arm_2k.jpg",
+      "bytes": 1861438,
+      "sha256": "6527473aa358b5f8c73cae1a8e5d66b764c9971b3dc7ca569951a084ae2008d0",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_bowl_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bowl_01/wooden_bowl_01_diff_2k.jpg",
+      "bytes": 1750787,
+      "sha256": "2c9405291f6e23e5e376d2ceed2051f63f3a6e0c731de5add5ca6c6ec2a7dc7d",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 6465864,
+  "materials": [
+    {
+      "name": "wooden_bowl_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "e51477bf60c52466ad99e42cca839140b672c5c931d5ffb011568b2206a082ef"
+  }
+}

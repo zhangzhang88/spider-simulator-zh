@@ -1,0 +1,127 @@
+{
+  "asset": "standing_picture_frame_01",
+  "name": "Standing Picture Frame 01",
+  "source": "https://polyhaven.com/a/standing_picture_frame_01",
+  "provider": "Poly Haven",
+  "authors": {
+    "James Ray Cock": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    200.7998451590538,
+    100.2768762409687,
+    249.65811520814896
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/standing_picture_frame_01/standing_picture_frame_01_2k.gltf",
+      "bytes": 6936,
+      "sha256": "78b7f1319de7c425e389c0bfaacb2d66d3aa4109a33327857c194b28c86191f6"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_artwork_rough_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_artwork_rough_2k.jpg",
+      "bytes": 49548,
+      "sha256": "8415728143b9270913ae3d79351400fbd5295bb56e6571ea8c829b68792d9ae4",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_artwork_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_artwork_diff_2k.jpg",
+      "bytes": 402040,
+      "sha256": "3863f16fcab8e5a796f6fc6550293635e6df4dd934364568ad827f57184bbca8",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_arm_2k.jpg",
+      "bytes": 370774,
+      "sha256": "2db863d0734bbd104c6874042bde967942e8abb2e4a258cddc00a82bdf3bb0c0",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "standing_picture_frame_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/standing_picture_frame_01/standing_picture_frame_01.bin",
+      "bytes": 55424,
+      "sha256": "bdaf666c5011671c55d5661171d2395cee7d80f1558e92760c663050cba39b49"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_nor_gl_2k.jpg",
+      "bytes": 150213,
+      "sha256": "462f8a7906a6f516da430e388da264cc14f07e12db10a54a672bd00f7815af5d",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_artwork_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_artwork_nor_gl_2k.jpg",
+      "bytes": 66229,
+      "sha256": "5e1bf0ca59c8f0d62501b1b3b426d43183660fc0ffe5beb1cf5017b34b5f4938",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/standing_picture_frame_01_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/standing_picture_frame_01/standing_picture_frame_01_diff_2k.jpg",
+      "bytes": 338279,
+      "sha256": "c8e91b45a2952dd8bcee5d348c57c878715e3f9cf3515856eebeb7661e5e61d4",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 1439443,
+  "materials": [
+    {
+      "name": "standing_picture_frame_01_glass",
+      "alpha": "BLEND",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    },
+    {
+      "name": "standing_picture_frame_01_artwork",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    },
+    {
+      "name": "standing_picture_frame_01",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "af2fd405c6906b76686ccc4470b96976fe48ed0908f9652ec72bc7f36c42dfce"
+  }
+}

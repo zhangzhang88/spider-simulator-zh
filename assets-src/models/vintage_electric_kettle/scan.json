@@ -1,0 +1,87 @@
+{
+  "asset": "vintage_electric_kettle",
+  "name": "Vintage Electric Kettle",
+  "source": "https://polyhaven.com/a/vintage_electric_kettle",
+  "provider": "Poly Haven",
+  "authors": {
+    "SV Garip": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    320.89072465896606,
+    248.55303764343262,
+    304.7400116920471
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/vintage_electric_kettle/vintage_electric_kettle_2k.gltf",
+      "bytes": 4801,
+      "sha256": "21db2a404702527ddf0ec1cede88cfc98fd284cc24d5dbcd0dc2324197f5582c"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/vintage_electric_kettle_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_2k.jpg",
+      "bytes": 2521188,
+      "sha256": "6b2eef6085f51cecda56d24dec251537f35102c4cdffdbb4e5c93e759273bd8d",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/vintage_electric_kettle_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_diff_2k.jpg",
+      "bytes": 1995436,
+      "sha256": "6861d30b8cbeab6214d4afb5793fd7b2147a356aca3f437a3aaf06c2acb65a6e",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/vintage_electric_kettle_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_arm_2k.jpg",
+      "bytes": 2613993,
+      "sha256": "e11dc1cd2eaa23759c65d8f864647dbbde31a599ea23a1726c8f2494df2f96c9",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "vintage_electric_kettle.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_electric_kettle/vintage_electric_kettle.bin",
+      "bytes": 416612,
+      "sha256": "6be39ebc1893feaef3aa05bec6d2bf069af65fec0c1500422aaedf14357dab59"
+    }
+  ],
+  "download_bytes": 7552030,
+  "materials": [
+    {
+      "name": "vintage_electric_kettle",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    },
+    {
+      "name": "vintage_electric_kettle_glass",
+      "alpha": "BLEND",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "5efd25cb564068b90dd421314b18b170adb2f2344dcf03763759c06c6ad6257e"
+  }
+}

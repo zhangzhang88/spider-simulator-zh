@@ -1,0 +1,80 @@
+{
+  "asset": "wooden_cutting_board",
+  "name": "Wooden Cutting Board",
+  "source": "https://polyhaven.com/a/wooden_cutting_board",
+  "provider": "Poly Haven",
+  "authors": {
+    "Kuutti Siitonen": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    449.8896151781082,
+    246.6525286436081,
+    41.25304119224893
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_cutting_board/wooden_cutting_board_2k.gltf",
+      "bytes": 2852,
+      "sha256": "641b873cd36f563b7ad3de0fe707e903fa1eddd93a6d99d3726b9aa300cafbec"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_cutting_board_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_cutting_board/wooden_cutting_board_diff_2k.jpg",
+      "bytes": 3265089,
+      "sha256": "a5518524909990c8c11bfd223d8e78d4b52e4163a377c474ed69bf21c1631c2a",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_cutting_board_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_cutting_board/wooden_cutting_board_arm_2k.jpg",
+      "bytes": 1609761,
+      "sha256": "02c3ba029aec02a3a261a8764a505f05ca5cec285bd14edc4cbf311a2d4556ea",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_cutting_board_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_cutting_board/wooden_cutting_board_nor_gl_2k.jpg",
+      "bytes": 3109527,
+      "sha256": "4316f0c5099f964ef877dd12d25885821ca27b4ff01e65dc6f8ecaffc86e53b3",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "wooden_cutting_board.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_cutting_board/wooden_cutting_board.bin",
+      "bytes": 94688,
+      "sha256": "d7fa7549afcae99eb4739dfb13039f1e56f03327c2936cb021bfd05c3afad839"
+    }
+  ],
+  "download_bytes": 8081917,
+  "materials": [
+    {
+      "name": "wooden_cutting_board",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "adbd24154093645998edd11c5698782733ff18f19c112254207cf979e5f3118f"
+  }
+}

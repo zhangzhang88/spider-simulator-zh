@@ -1,0 +1,80 @@
+{
+  "asset": "wooden_spoon",
+  "name": "Wooden Spoon",
+  "source": "https://polyhaven.com/a/wooden_spoon",
+  "provider": "Poly Haven",
+  "authors": {
+    "Ronnie Barter": "All"
+  },
+  "license": "CC0",
+  "kind": "model",
+  "variant": "2k",
+  "provider_dimensions": [
+    86.66010573506355,
+    277.6350826025009,
+    25.113525800406933
+  ],
+  "files": [
+    {
+      "role": "entry",
+      "path": "model.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_spoon/wooden_spoon_2k.gltf",
+      "bytes": 2773,
+      "sha256": "0d1642fa9ce80680a51fbd00367d9b2b59543560a8db360249f6afbf150a3692"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_spoon_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_spoon/wooden_spoon_diff_2k.jpg",
+      "bytes": 1467757,
+      "sha256": "546ca2bd96383a411ae1019760bedb6a4f3042b187fb80f2f85e502cbbd62a14",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_spoon_nor_gl_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_spoon/wooden_spoon_nor_gl_2k.jpg",
+      "bytes": 3763297,
+      "sha256": "1187f3849f4afe5780742eb88c02acf689d10fdf29cf2b603b86418322e0a4b2",
+      "pixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "role": "dependency",
+      "path": "wooden_spoon.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_spoon/wooden_spoon.bin",
+      "bytes": 153184,
+      "sha256": "c5127424529569f326cdd5290ebce748f2e2947a584df28c6d8f01cb63a93535"
+    },
+    {
+      "role": "dependency",
+      "path": "textures/wooden_spoon_arm_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_spoon/wooden_spoon_arm_2k.jpg",
+      "bytes": 2005583,
+      "sha256": "9b27747be8a733221cb0a27c75de202c72b55945c06b1923abc193862880b6c6",
+      "pixels": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "download_bytes": 7392594,
+  "materials": [
+    {
+      "name": "wooden_spoon",
+      "alpha": "OPAQUE",
+      "color": true,
+      "normal": true,
+      "roughness": true
+    }
+  ],
+  "model": {
+    "path": "model.glb",
+    "sha256": "6e93bb7febf62942a3c70fe6f851193e8eda86bb016ac9d7b31458bffeb7ccc7"
+  }
+}
